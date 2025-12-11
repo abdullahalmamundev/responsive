@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive WebSite</title>
+    <style>
+        body{
+            border: 2px solid rgb(233, 214, 200);
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+        .image-container{
+            display: flex;
+        }
+        .image-container img{
+            width: 100%;
+        }
+        .image-container div{
+            width: 50%;
+        }
+
+        @media screen and (max-width: 576px) {
+            .image-container{
+                flex-direction: column-reverse;
+            }
+            .image-container div{
+                width: 100%;
+            }
+            
+        }
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <h2>Responsive WebSite</h2>
+        <ol>
+            <li>Viewport meta tag</li>
+            <li>CSS Relative Unit</li>
+            <li>Body max width and horizontal center align</li>
+            <li>Image fluid</li>
+            <li>Two column flex and use media query with flex direction column.</li>
+            <li>Multi column: grid layout</li>
+            <li>Menu Responsive: Will need Javascript</li>
+        </ol>
+    </header>
+    <main>
+        <div class="image-container">
+            <div>
+                <img src="image/images.webp" alt="">
+
+            </div>
+            <div>
+                <img src="image/tiger.jpg" alt=""> 
+            </div>
+        </div>
+        
+        
+    </main>
+    
+</body>
+</html>
